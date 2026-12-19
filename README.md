@@ -456,7 +456,7 @@ int main()
 }
 
 # Output:
-<img width="1968" height="1141" alt="image" src="https://github.com/user-attachments/assets/0ac9cfd0-628c-4bb9-9b54-98474a465286" />
+<img width="1344" height="788" alt="Screenshot 2026-12-19 135203" src="https://github.com/user-attachments/assets/c152b383-fe75-4d93-b8ce-58b6fa31e06f" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
